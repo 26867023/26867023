@@ -39,8 +39,8 @@
 ### `>_` Telemetry & Metrics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=26867023&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=26867023&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=26867023&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165em" src="https://streak-stats.demolab.com?user=26867023&theme=github-dark-blue&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </div>
 
 <br />
