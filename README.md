@@ -1,9 +1,8 @@
 <div align="center">
 
-<!-- 终端打字机 Banner -->
-<a href="https://github.com/26867023">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+26867023;Backend+Engineer+%7C+Python+%26+Go;Building+High-Performance+Systems+%26+Tools" alt="Typing SVG" />
-</a>
+<!-- 标题：如果上面的动态打字机图片加载慢/空白，可以直接用下面这行纯文字标题 -->
+<h1><code>$ whoami → 26867023</code></h1>
+<p><b>Backend Engineer | Python & Go | High-Performance Systems & DevTools</b></p>
 
 <!-- 状态徽章 -->
 <p>
@@ -18,24 +17,34 @@
 
 ### `>_` System Profile
 
-```go
-package main
+| Key | Value |
+| :--- | :--- |
+| **Role** | Backend & Tools Developer |
+| **Core Stack** | Python · Go |
+| **Focus** | High Concurrency · Web Services · DevTools · Automation |
+| **Status** | `Coding & Shipping...` |
 
-type Developer struct {
-    ID        string
-    Role      string
-    Languages []string
-    Interests []string
-    Status    string
-}
+---
 
-func main() {
-    me := Developer{
-        ID:        "26867023",
-        Role:      "Backend & Tools Developer",
-        Languages: []string{"Python", "Go"},
-        Interests: []string{"High Concurrency", "Web Services", "DevTools", "Automation"},
-        Status:    "Coding & Shipping...",
-    }
-    _ = me
-}
+### `>_` Tech Stack
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,go,linux,docker,git,mysql,redis,nginx,bash,vscode&theme=dark" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
+### `>_` Telemetry & Metrics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=26867023&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=26867023&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=26867023&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+</div>
