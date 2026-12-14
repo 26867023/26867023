@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 标题：如果上面的动态打字机图片加载慢/空白，可以直接用下面这行纯文字标题 -->
-<h1><code>$ whoami → 26867023</code></h1>
+<h1><code>$ whoami → 26867023@qq.com</code></h1>
 <p><b>Backend Engineer | Python & Go | High-Performance Systems & DevTools</b></p>
 
 <!-- 状态徽章 -->
@@ -46,5 +46,5 @@
 <br />
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=26867023&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <p>长江</p>
 </div>
