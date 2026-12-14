@@ -1,0 +1,38 @@
+name: Generate Snake Animation
+
+on:
+  # 每 12 小时自动运行更新
+  schedule:
+    - cron: "0 */12 * * *"
+  # 允许手动立即触发
+  workflow_dispatch:
+  # 推送到主分支时触发
+  push:
+    branches:
+      - main
+      - master
+
+# 授予工作流写入权限，防止推送 output 分支时出现 403 报错
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate dark snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: 26867023
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
